@@ -1,7 +1,8 @@
-venv/
-data/candidates.jsonl
 __pycache__/
 *.pyc
+venv/
+.venv/
 .DS_Store
-*.pyo
-.streamlit/
+# full dataset (about 490 MB) - download it separately
+data/candidates.jsonl
+ranked_candidates.csv
